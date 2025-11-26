@@ -1,0 +1,1324 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ashitacast>
+   	<settings>
+		<buffupdate>true</buffupdate>
+		<statusupdate>true</statusupdate>
+		<hpupdate>false</hpupdate>
+		<autoupdate>true</autoupdate>
+	</settings>
+
+	<sets>
+		<!-- This is your idle set. Load it with HP/DT/Movement or Whatever. -->
+		<set name="Idle" baseset="ENMITY"> <!-- Disengage trigger pullback on the run set. -->
+			<head>Chev. Armet +2</head>
+			<body>Nyame Mail</body>
+			<hands>Sakpata's Gauntlets</hands>
+			<legs>Nyame Flanchard</legs>
+			<feet>Nyame Sollerets</feet>
+			<neck>Bathy Choker +1</neck>
+			<waist>Carrier's Sash</waist>
+			<ear1>Infused Earring</ear1>
+			<ear2>Eabani Earring</ear2>
+			<ring1>Shadow Ring</ring1>
+			<ring2>Vengeful Ring</ring2>
+			<back>Shadow Mantle</back>
+		</set>
+
+		<!-- This is just town gear if you want to use it. I use this to make myself stand out.  -->
+		<set name="Town">
+			<head>Chev. Armet +2</head>
+			<body>Arke Corazza</body>
+			<hands>Sakpata's Gauntlets</hands>
+			<legs>Carmine Cuisses +1</legs>
+			<feet>Rev. Leggings +1</feet>
+			<neck>Unmoving Collar +1</neck>
+			<waist>Sailfi Belt +1</waist>
+			<ear1>Domin. Earring +1</ear1>
+			<ear2>Telos Earring</ear2>
+			<ring1>Chirich Ring +1</ring1>
+			<ring2>Defending Ring</ring2>
+			<back>Santle</back>
+		</set>
+
+		<!-- This is a resting set in case you want to use one. -->
+		<set name="Resting" baseset="MDT">
+		</set>		
+
+		<!-- A LOLEvasion set is available if you type /eva . -->
+		<set name="Evasion">
+		    <main>Malignan</main>
+			<sub>Sacro Bul</sub>
+			<ammo>Cluster</ammo>
+			<head>Nyame Helm</head>
+			<body>Nyame Mail</body>
+			<hands>Nyame Gauntlets</hands>
+			<legs>Nyame Flanchard</legs>
+			<feet>Nyame Sollerets</feet>
+			<neck augment="O2388127645696350">Bathy Choker +1</neck>
+			<waist>Carrier's Sash</waist>
+			<ear1>Eabani Earring</ear1>
+			<ear2>Infused Earring</ear2>
+			<ring1>Vengeful Ring</ring1>
+			<ring2>Defending Ring</ring2>
+			<back>Shadow Mantle</back>
+		</set>
+
+		<!-- A MDT set you can switch to with /mdt -->
+		<!-- PLDs with Aegis cap MDT with Shell IV, so stack MDB, HP, etc. instead! -->
+		<set name="MDT">
+		    <sub>Priwe</sub>
+			<ammo>Staunch tathlum +1</ammo>
+			<head>Chev. Armet +2</head>
+			<body>Sakpata's Plate</body>
+			<hands>Sakpata's gauntlets</hands>
+			<legs>Nyame Flanchard</legs>
+			<feet>Nyame Sollerets</feet>
+			<neck>Warder's Charm +1</neck>
+			<waist>Carrier's sash</waist>
+			<ear1>Lugra Earring +1</ear1>
+			<ear2>Ethereal earring</ear2>
+			<ring1>Shadow Ring</ring1>
+			<ring2>Zanhi Ring</ring2>
+			<back>Tuilha cape</back> <!-- cape -->
+		</set>
+
+		<!-- Same routine as MDT, use /pdt to lock to it -->
+		<set name="PDT" >
+		    <sub></sub>
+			<ammo></ammo>
+			<head>Arke Zuchetto</head>
+			<body>Arke Corazza</body>
+			<hands>Arke manopolas</hands>
+			<legs>Arke Cosciales</legs>
+			<feet>Rev. leggings +3</feet>
+			<neck>Loricate torque +1</neck>
+			<waist>Sailfi belt +1</waist>
+			<ear1>Ethereal Earring</ear1>
+			<ear2>Chev. Earring</ear2>
+			<ring1>Chirich Ring +1</ring1>
+			<ring2>Defending Ring</ring2>
+			<back augment="S46197344655876612780071">Rudianos's Mantle</back>
+		</set>
+
+		<!-- Your general TP set for lower level content. Go ham! -->
+		<set name="TP-Old">
+			<range></range>
+			<head>Chev. Armet +2</head>
+			<body>Arke Corazza</body>
+			<hands>Sakpata's Gauntlets</hands>
+			<legs>Arke Cosciales</legs>
+			<feet>Rev. leggings +3</feet>
+			<neck>Unmoving Collar +1</neck>
+			<waist>Sailfi Belt +1</waist>
+			<ear1>Lugra Earring +1</ear1>
+			<ear2>Domin. Earring +1</ear2>
+			<ring1>Chirich Ring +1</ring1>
+			<ring2>Defending Ring</ring2>
+			<back augment="S46197344655876612780071">Rudianos's Mantle</back>
+		</set>
+
+
+		<!-- An accuracy set for higher level content in case you don't need to lock a DT set. -->
+		<set name="TP-Acc" baseset="TP-Old">
+			<range></range>
+			<head>Sakpata's helm</head>
+			<body>Sakpata's plate</body>
+			<hands>Sakpata's Gauntlets</hands>
+			<legs>Sakpata's cuisses</legs>
+			<feet>Sakpata's leggings</feet>
+			<neck>Vim torque +1</neck>
+			<waist>Sailfi Belt +1</waist>
+			<ear1>Domin. Earring +1</ear1>
+			<ear2>Telos Earring</ear2>
+			<ring1>Chirich Ring +1</ring1>
+			<ring2>Defending Ring</ring2>
+			<back augment="S46197344655876612780071">Rudianos's Mantle</back>
+		</set>
+
+		<!-- General Fast Cast set. -->
+		<set name="FastCast" baseset="SIRD">
+
+			<head>Chev. Armet +2</head>
+			<body>Sacro breastplate</body>
+			<hands>Leyline Gloves</hands>
+			<feet>Odyssean Greaves</feet>
+			<neck>Voltsurge</neck>
+			<ear2>Chev. Earring</ear2>
+			<ring1>Stikini Ring</ring1>
+			<ring2>Defending Ring</ring2>
+		</set>
+
+		<!-- Spell Interrupt Rate Down set for when need it. Will only swap in for
+		midcast. Only spell it's setup to not overwrite is Reprisal. If you want it
+		to, then remove the lock="true" for Reprisal in the midcast section. -->
+		<set name="SIRD">
+			<sub></sub>
+			<ammo>Staunch Tath</ammo>
+			<head>Souv. Schaller +1</head>
+			<body>Chev. cuirass +2</body>
+			<hands>Eschite Gauntlets</hands>
+			<legs>Carmine Cuisses +1</legs>
+			<feet>Odyssean Greaves</feet>
+			<neck>Loricate Torque +1</neck>
+			<waist>Sailfi belt +1</waist>
+			<ear1>Knightly Earring</ear1>
+			<ear2>Chev. Earring</ear2>
+			<ring1>Stikini Ring</ring1>
+			<ring2>Defending Ring</ring2>
+			<back augment="S46197344655876612780071">Rudianos's Mantle</back>
+		</set>
+
+		<!-- Set is used for recast times when Enmtiy or Potency aren't required. -->
+		<set name="Haste">
+			<ammo>Sapie Orb</ammo>
+			<head>Chev. Armet +2</head>
+			<body>Arke Corazza</body>
+			<hands>Sakpata's Handschuhs</hands>
+			<legs>Arke Cosciales</legs>
+			<feet>Rev. Leggings +3</feet>
+			<neck>Loricate Torque +1</neck>
+			<waist>Sailfi Belt +1</waist>
+			<ear1>Ethereal Earring</ear1>
+			<ear2>Chevalier'S Earring</ear2>
+			<ring1>Chirich Ring +1</ring1>
+			<ring2>Zanhi Ring</ring2>
+			<back></back>
+		</set>
+
+
+		<!-- Below are several sets to swap to when JAs are activated. They load out rest
+		of slots with enmity. -->
+		<set name="Invincible" baseset="Enmity">
+			<legs>Cab. Breeches +1</legs>
+		</set>
+
+		<set name="Holy Circle" baseset="Enmity">
+			<feet>Rev. Leggings +3</feet>
+		</set>
+
+		<set name="Shield Bash" baseset="Enmity">
+			<hands>Cab. Gauntlets +1</hands>
+			<ear1>Knightly Earring</ear1>
+		</set>
+
+		<set name="Sentinel" baseset="Enmity">
+			<feet>Cab. Leggings +1</feet>
+		</set>
+
+		<set name="Fealty" baseset="Enmity">
+			<body>Cab. Surcoat +1</body>
+		</set>
+
+		<set name="Divine Emblem" baseset="Enmity">
+		</set>
+
+		<set name="Cover" baseset="Enmity">
+			<head>Rev. Coronet +2</head>
+			<body>Cab. Surcoat +1</body>
+		</set>
+
+		<!-- Potency based off of current TP and modified greatly by MND. -->
+		<set name="Chivalry" baseset="Enmity">
+			<ammo>Aqua Sachet</ammo>
+			<head>Rev. Coronet +2</head>
+			<body>Rev. Surcoat +3</body>
+			<hands>Sulev. Gauntlets +2</hands>
+			<legs augment="D21732731652876">Carmine Cuisses +1</legs>
+			<feet augment="D16235139959052">Carmine Greaves</feet>
+			<neck>Weike Torque</neck>
+			<waist>Luminary Sash</waist>
+			<ear1>Lifestorm Earring</ear1>
+			<ear2>Odnowa Earring +1</ear2>
+			<ring1>Levia. Ring</ring1>
+			<ring2>Moonbeam Ring</ring2>
+			<back>Tuilha Cape</back>
+		</set>
+
+		<!-- Potency based off of VIT. -->
+		<set name="Rampart" baseset="Enmity">
+			<ammo>Iron Gobbet</ammo>
+			<head>Cab. Coronet +1</head>
+			<body>Rev. Surcoat +3</body>
+			<hands augment="D10441174044418">Souv. Handschuhs</hands>
+			<legs augment="D15938765744130">Souv. Diechlings +1</legs>
+			<feet>Rev. Leggings +3</feet>
+			<neck>Apathy Gorget</neck>
+			<waist>Creed Baudrier</waist>
+			<ear1>Arete del luna +1</ear1>
+			<ear2>Odnowa Earring +1</ear2>
+			<ring1>Titan Ring</ring1>
+			<ring2>Moonbeam Ring</ring2>
+			<back>Fierabras's Mantle</back>
+		</set>
+
+		<!-- A Curing Waltz set for when you /dnc. -->
+		<set name="Waltz">
+		</set>
+
+		<!-- Can add rules for a Step set in case they won't or whatever weird reason you choose. -->
+		<set name="Step">
+		</set>
+
+		<!-- A theoretical ranged set... For in case you decide to throw something SE decides to add
+		PLD to instead of just Flashing like any normal situation would allow.
+
+		I guess if you REALLY WANT TO, you could use a bow... weirdo. -->
+		<set name="Ranged">
+		</set>
+
+		<!-- Below are several WS sets. Old and Acc are based on the Accuracy mode toggle we use
+		for TP sets. -->
+
+		<!-- Savage Blade: STR:50% ; MND:50% modifier. -->
+		<set name="Savage-Old">
+			<head>Blistering Sallet +1</head>
+			<body>Sakpata's plate</body>
+			<hands>Sakpata's Gauntlets</hands>
+			<legs>Augury Cuisses +1</legs>
+			<feet>Sakpata's leggings</feet>
+			<neck>Fotia Gorget</neck>
+			<waist>Fotia belt</waist>
+			<ear1>Lugra Earring +1</ear1>
+			<ear2>>Thrud Earring</ear2>
+			<ring1>Epaminondas's Ring</ring1>
+			<ring2>Rufescent Ring</ring2>
+			<back augment="S81370710841860612387143">Rudianos's Mantle</back>
+		</set>		
+		<set name="Savage-OldHP">
+			<head>Blistering Sallet +1</head>
+			<body>Sakpata's plate</body>
+			<hands>Sakpata's Gauntlets</hands>
+			<legs>Augury Cuisses +1</legs>
+			<feet>Sakpata's leggings</feet>
+			<neck>Fotia Gorget</neck>
+			<waist>Grunfeld Rope</waist>
+			<ear1>Lugra Earring +1</ear1>
+			<ear2>Thrud Earring</ear2>
+			<ring1>Epaminondas's Ring</ring1>
+			<ring2>Rufescent Ring</ring2>
+			<back augment="S81370710841860612387143">Rudianos's Mantle</back>
+		</set>
+		<set name="Savage-Acc" baseset="Savage-Old">
+			<ammo></ammo>
+			<hands>Odys Gaun</hands>
+			<legs>Sakpata's Cuisses</legs>
+			<waist>Fotia belt</waist>
+			<range></range>
+		    <back augment="S81370710841860612387143">Rudianos's Mantle</back>
+		</set>
+
+		<set name="Savage-AccHP">
+			<main></main>
+			<head>Blistering Sallet +1</head>
+			<body>Sakpata's plate</body>
+			<hands>Odys Gaun</hands>
+			<legs>Sakpata's Cuisses</legs>
+			<feet>Nyame Sollerets</feet>
+			<neck>Fotia Gorget</neck>
+			<waist>Fotia Belt</waist>
+			<ear1>Lugra Earring +1</ear1>
+			<ear2>Thrud Earring</ear2>
+			<ring1>Epaminondas's Ring</ring1>
+			<ring2>Rufescent Ring</ring2>
+			<back augment="S81370710841857612387143">Rudianos's Mantle</back>
+		</set>
+		<!-- Sanguide Blade: STR:30% ; MND:50% modifiers but heavily improved with MAB and
+		Player INT vs Target is a factor. Since you will likely spam this doing your CP on PLD,
+		make one a set! -->
+		<set name="Sang-Old" baseset="Aeolian-Old" lock="true">
+
+			<body augment="O2456978194432354">Cohort Cloak +1</body>
+			<hands>Odyssean Gauntlets</hands>
+			<legs augment="O2456978194432291">Augury Cuisses +1</legs>
+			<feet>Nyame Sollerets</feet>
+			<neck>Fotia Gorget</neck>
+			<waist>Fotia Belt</waist>
+			<ear1>Lugra Earring +1</ear1>
+			<ear2>Friomisi Earring</ear2>
+			<ring1 augment="O2456978194432306">Metamor. Ring +1</ring1>
+			<ring2>Epaminondas's Ring</ring2>
+			<back augment="S81370710841857612387143">Rudianos's Mantle</back>
+		</set>
+		<set name="Sang-OldHP" baseset="Aeolian-Old" lock="true">
+		
+		    <head>Nyame Helm</head>
+		    <body>Nyame Mail</body>
+		    <legs>Nyame Flanchard</legs>
+		    <hands>Odyssean Gauntlets</hands>
+		    <legs>Nyame Flanchard</legs>
+		    <feet>Nyame Sollerets</feet>
+		    <neck>Fotia Gorget</neck>
+		    <waist>Fotia Belt</waist>
+		    <ear1>Lugra Earring +1</ear1>
+		    <ear2>Friomisi Earring</ear2>
+		    <ring1 augment="O2456978194432306">Metamor. Ring +1</ring1>
+   		    <ring2>Epaminondas's Ring</ring2>
+		    <back augment="S81370710841857612387143">Rudianos's Mantle</back>
+		</set>
+		<set name="Sang-Acc" baseset="Sang-Old" lock="true">
+		</set>
+		<set name="Sang-AccHP" baseset="Sang-OldHP" lock="true"></set>
+
+		<!-- Aeolian Edge: DEX:40%; INT:40% modifiers. I'm lazy and just base it on my Sanguine
+		set mostly to keep inventory in check. -->
+		<set name="Aeolian-Old" lock="true">
+			<sub></sub>
+			<range></range>
+			<ammo>Ghastly</ammo>
+			<head>Nyame helm</head>
+			<body>Sacro Breastplate</body>
+			<hands>Nyame Gauntlets</hands>
+			<legs>Augury Cuisses +1</legs>
+			<feet>Nyame Sollerets</feet>
+			<neck>Sibyl scarf</neck>
+			<waist>Fotia belt</waist>
+			<ear1>Lugra Earring +1</ear1>
+			<ear2>Domin. Earring +1</ear2>
+			<ring1>Metamor. Ring +1</ring1>
+			<ring2>Shiva Ring +1</ring2>
+			<back augment="S81370710841857612387143">Rudianos's Mantle</back>
+		</set>
+
+		<set name="Aeolian-Acc" baseset="Aeolian-Old" lock="true">
+		    <range>Ullr</range>
+			<ammo></ammo>
+		    <head>Nyame Helm</head>
+		    <body>Sacro Breastplate</body>
+		    <legs>Nyame Flanchard</legs>
+		    <hands>Nyame Gauntlets</hands>
+		    <legs>Augury cuisses +1</legs>
+		    <feet>Nyame Sollerets</feet>
+		    <neck>Sibyl scarf</neck>
+		    <waist>Acuity Belt +1</waist>
+		    <ear1>Lugra Earring +1</ear1>
+		    <ear2>Moonshade Earring</ear2>
+		    <ring1>Metamor. Ring +1</ring1>
+   		    <ring2>Shiva Ring +1</ring2>
+		    <back augment="S81370710841857612387143">Rudianos's Mantle</back>
+		</set>
+
+		<!-- Atonement: Based heavily off current enmity on target. Caps at low dmg but can be
+		slightly improved with Weapon skill damage +% gear. -->
+
+		<set name="Atone-Old" lock="true">
+			<ammo>Egoist's Tathlum</ammo>
+			<head augment="S81381464424581">Odyssean Helm</head>
+			<body>Phorcys Korazin</body>
+			<hands>Flam. Manopolas +1</hands>
+			<legs augment="D15938765744130">Souv. Diechlings +1</legs>
+			<feet>Sulev. Leggings +1</feet>
+			<neck>Fotia Gorget</neck>
+			<waist>Fotia Belt</waist>
+			<ear2 augment="S560011289">Moonshade Earring</ear2>
+			<ear1>Ishvara Earring</ear1>
+			<ring1>Apeile Ring</ring1>
+			<ring2>Apeile Ring +1</ring2>
+			<back>Moonbeam Cape</back>
+		</set>
+
+		<set name="Atone-Acc" baseset="Atone-Old" lock="true">
+		</set>
+
+		<!-- This will equip gear for all your other WS's. -->
+		<set name="Multi-Old" baseset="Savage-Old">
+		</set>
+
+		<set name="Multi-Acc" baseset="Multi-Old">
+		</set>
+
+		<!-- General Enmity set for Provoke and used to fill sets out with Enmity. -->
+		<set name="ENMITY">
+		    <main></main>
+			<sub></sub>
+			<ammo></ammo>
+			<head>Loess Barbuta +1</head>
+			<body>Chev. cuirass +2</body>
+			<hands augment="D4106239164418">Souv. Handsch. +1</hands>
+			<legs augment="D15938765744130">Souv. Diechlings +1</legs>
+			<feet augment="D15938765744130">Souveran Schuhs +1</feet>
+			<neck>Warder's Charm +1</neck>
+			<waist>Carrier's Sash</waist>
+			<ear1></ear1>
+			<ear2>Chev. Earring</ear2>
+			<ring1>Shadow Ring</ring1>
+			<ring2>Defending Ring</ring2>
+			<back augment="S46197344655876612780071">Rudianos's Mantle</back>
+		</set>
+
+		<!-- Flash set with lots of Enmity and pieces to help with recast timer. -->
+        <set name="Flash">
+		    <main></main>
+			<sub></sub>
+			<ammo></ammo>
+			<head>Loess Barbuta +1</head>
+			<body>Chev. cuirass +2</body>
+			<hands augment="D4106239164418">Souv. Handsch. +1</hands>
+			<legs augment="D15938765744130">Souv. Diechlings +1</legs>
+			<feet augment="D15938765744130">Souveran Schuhs +1</feet>
+			<neck>Unmoving Collar +1</neck>
+			<waist>Sailfi belt +1</waist>
+			<ear1 augment="O2405207900160302">Arete del Luna +1</ear1>
+			<ear2 augment="S44131461564044">Chev. Earring</ear2>
+			<ring1>Shadow Ring</ring1>
+			<ring2>Defending Ring</ring2>
+			<back augment="S46197344655876612780071">Rudianos's Mantle</back>
+		</set>
+
+		<!-- General Cure potency set, I'm lazy and use same set for party and self-cures. -->
+		<set name="cure" baseset="ENMITY">
+			<ammo>Staunch Tat</ammo>
+			<head>Nyam</head>
+			<body>Sakpata's Plate</body>
+			<hands>Nyam</hands>
+			<legs>Rev. Breech</legs>
+			<feet>Rev. Leggin</feet>
+			<neck>Sacro gorget</neck>
+			<waist>Rumination Sash</waist>
+			<ear1>Nourish. Earring +1</ear1>
+			<ear2>Chev. Earring</ear2>
+			<ring1>Sirona's Ring</ring1>
+			<ring2>Stikin</ring2>
+			<back>Solemnity Cape</back>
+		</set>
+		<!-- Cure set used when current HP is more than 2200. Look at spell rules
+		to adjust this variable to your liking. -->
+		<set name="CureHP" baseset="ENMITY">
+			<ammo>Egoist's Tathlum</ammo>
+			<head>Chev. Armet +2</head>
+			<body>Rev. Surcoat +3</body>
+			<hands>Souv. Handschuhs +1</hands>
+			<legs>Rev. Breeches +2</legs>
+			<feet>Rev. Leggings +3</feet>
+			<neck>Incanter's torque</neck>
+			<waist>Hachirin-no-obi</waist>
+			<ear1>Nourish. Earring +1</ear1>
+			<ear2>Chev. Earring</ear2>
+			<ring1>Stikini Ring</ring1>
+			<ring2>Stikini Ring</ring2>
+			<back>Moonbeam Cape</back>
+		</set>
+
+		<!-- Enlight set to increase potency. As much Divine magic skill gear as you
+		can manage, then HP + Spell Interrupt Down for other slots. -->
+		<set name="Enlight">
+			<ammo>Egoist's Tathlum</ammo>
+			<head>Chev. Arm</head>
+			<body>Rev. Surcoat +3</body>
+			<neck>Moonbeam Necklace</neck>
+			<waist>Asklepian Belt</waist>
+			<ear1>Beatific Earring</ear1>
+			<ear2>Knightly Earring</ear2>
+			<ring1>Globidonta Ring</ring1>
+			<ring2>Moonbeam Ring</ring2>
+			<back>Moonbeam Cape</back>
+		</set>
+		
+		<!-- Phalanx set. Stack as much Enhancing magic skill, Phalanx+, and MND
+		as possible. Pad out with the usual pieces. -->
+		<set name="Phalanx">
+			<main>Sakpata's</main>
+			<sub>Pri</sub>
+			<ammo>Staunch Tat</ammo>
+			<head augment="S19173945481249">Yorium Barbuta</head>
+			<body augment="S19173677035551">Yorium Cuirass</body>
+			<hands>Souv. Handsch. +1</hands>
+			<legs>Sakpata's Cuisses</legs>
+			<feet>Souveran Schuhs +1</feet>
+			<neck>Incanter's Torque</neck>
+			<waist>Olympus Sash</waist>
+			<ear1>Andoaa Earring</ear1>
+			<ear2>Mimir Earring</ear2>
+			<ring1>Stikini Ring</ring1>
+			<ring2>Stikini Ring</ring2>
+			<back>Weard Mantle</back>
+		</set>
+		
+		<!--     Reprisal     needs     haste.     stack it up! -->
+		<set name="Reprisal" baseset="FastCast">
+			<sub>Priw</sub>
+			<head>Chev. Arm</head>
+			<body>Rev. Surcoat +3</body>
+			<hands>Eschite gauntlets</hands>
+			<legs>Carmine Cuisses +1</legs>
+			<feet>Rev. Leggings +3</feet>
+			<neck>Sguhh</neck>
+			<waist>Sailfi Belt +1</waist>
+		</set>
+		
+		<!-- Holy's dmg seems to be amplified best with MAB -> MND -> Divine skill. -->
+		<set name="Holy">
+			<ammo>Ghastly tathlum +1</ammo>
+			<body>Cohort cloak +1</body>
+			<hands>Leyline gloves</hands>
+			<legs>Augury cuisses +1</legs>
+			<feet>Nyame Sollerets</feet>
+			<neck>Incanter's torque</neck>
+			<waist>Hachirin-no-obi</waist>
+			<ear1>Hermetic Earring</ear1>
+			<ear2>Friomisi Earring</ear2>
+			<ring1>Metamorph ring +1</ring1>
+			<ring2>Weatherspoon ring</ring2>
+			<back>Tuilha Cape</back>
+		</set>
+		
+		<!-- Magic Evasion set to help evade/resist annoying casts. -->
+		<set name="MagicEva">
+			<ammo>Staunch Tathlum +1</ammo>
+			<head>Nyame helm</head>
+			<body>Nyame Mail</body>
+			<hands>Nyame gauntlets</hands>
+			<legs>Nyame Flanchard</legs>
+			<feet>Nyame Sollerets</feet>
+			<neck>Warder's charm +1</neck>
+			<waist>Carrier's Sash</waist>
+			<ear1>Odnowa Earring +1</ear1>
+			<ear2>Arete del Luna +1</ear2>
+			<ring1>Shadow Ring</ring1>
+			<ring2>Defending Ring</ring2>
+			<back augment="S46197344655876612780071">Rudianos's Mantle</back>
+		</set>		
+
+		<!-- Resist Charm set. Good luck! -->
+		<set name="Charm">
+			<sub>Ochin</sub>
+			<ammo>Staunch Tathlum +1</ammo>
+			<head>Arke Zuchetto</head>
+			<body>Nyame mail</body>
+			<hands>Nyame Gauntlets</hands>
+			<legs augment="D15938765744130">Souv. Diechlings +1</legs>
+			<feet>Nyame Sollerets</feet>
+			<neck>Unmoving Collar +1</neck>
+			<waist>Carrier's Sash</waist>
+			<ear1>Odnowa Earring +1</ear1>
+			<ear2>Arete del Luna +1</ear2>
+			<ring1>Wuji Ring</ring1>
+			<ring2>Defending Ring</ring2>
+			<back augment="S46197344655876612780071">Rudianos's Mantle</back>
+		</set>
+
+		<!-- Resist Death set. Good luck! --> 
+		<set name="Death" baseset="MagicEva">
+			<sub>Ochan</sub>
+			<ammo>Staunch Tathlum +1</ammo>
+			<neck>Unmoving Collar +1</neck>
+			<waist>Carrier's Sash</waist>
+			<ear1>Odnowa Earring +1</ear1>
+			<ear2>Arete del Luna +1</ear2>
+			<ring1>Shadow Ring</ring1>
+			<ring2>Defending Ring</ring2>
+			<back augment="S46197344655876612780071">Rudianos's Mantle</back>
+		</set>
+
+        <set name="Absorb">		
+			<ammo>Staunch Tathlum +1</ammo>
+			<head>Nyame helm</head>
+			<body>Nyame mail</body>
+			<hands>Nyame Gauntlets</hands>
+			<legs>Nyame Flanchard</legs>
+			<feet>Nyame Sollerets</feet>
+			<neck>Warder's Charm +1</neck>
+			<waist>Carrier's Sash</waist>
+			<ear1>Odnowa Earring +1</ear1>
+			<ear2>Arete del Luna +1</ear2>
+			<ring1>Shadow Ring</ring1>
+			<ring2>Defending Ring</ring2>
+			<back augment="S46197344655876612780071">Rudianos's Mantle</back>	
+		</set>
+		
+		<!-- Movement Speed toggle. Use this to lock into PDT/MDT and still kite effectively. -->
+		<set name="HippoSocks">
+			<feet>Hippo. Socks +1</feet>
+		</set>
+
+		<!-- Use this to have Packer grab any items you don't specifically call for in a gear set.
+		I use this to have it pull my weapon and shields. Can also have it pull meds / food into
+		inventory if you'd like. -->
+
+
+		<set name="its Flash"> <!-- But its really just Hate/Enmity this set is a dup and not used. -->
+			<head augment="O2456978194432376">Loess Barbuta +1</head>
+			<body>Chev. cuirass +2</body>
+			<hands augment="D4106239164418">Souv. Handsch. +1</hands>
+			<legs augment="D15938765744130">Souv. Diechlings +1</legs>
+			<feet augment="D15938765744130">Souveran Schuhs +1</feet>
+			<neck>Unmoving Collar +1</neck>
+			<waist>Asklepian sash</waist>
+			<ear1 augment="O2405207900160302">Arete del Luna +1</ear1>
+			<ear2 augment="S44131461564044">Chev. Earring</ear2>
+			<ring1>Shadow Ring</ring1>
+			<ring2>Defending Ring</ring2>
+			<back augment="S46197344655876612780071">Rudianos's Mantle</back>
+		</set>
+
+        <set name="Diaga" baseset="ENMITY">
+		</set>
+		
+
+        <set name="PROTECT" baseset="Phalanx">
+		<lring>Sheltered ring</lring>
+		<back augment="S46197344655876612780071">Rudianos's Mantle</back> <!-- Enmity cape -->
+		</set>
+
+        <set name="Aquaveil" baseset="FastCast">
+		<main>Nibiru faussar</main>
+		</set>
+
+		<set name="Facetank">
+			<sub>Ochai</sub>
+			<ammo>Staunch Tat</ammo>
+			<head>Chev. Armet +2</head>
+			<body>Arke Corazza</body>
+			<hands>Sakpata's Gauntlets</hands>
+			<legs>Arke Cosciales</legs>
+			<feet>Rev. Leggings +3</feet>
+			<neck augment="O2456978194432372">Loricate Torque +1</neck>
+			<waist>Carrier's Sash</waist>
+			<ear1>Ethereal Earring</ear1>
+			<ear2 augment="S44131461564044">Chev. Earring</ear2>
+			<ring1>Chirich Ring +1</ring1>
+			<ring2>Zanhi Ring</ring2>
+			<back augment="S46197344655876612780071">Rudianos's Mantle</back>
+		</set>
+		
+		
+		<set name="mantle">
+			<head>Sakpata's Helm</head>
+			<body>Sakpata's Plate</body>
+			<hands>Sakpata's Gauntlets</hands>
+			<legs>Sakpata's Cuisses</legs>
+			<feet augment="O17183014912422">Sakpata's Leggings</feet>
+			<neck augment="O2456978194432383">Vim Torque +1</neck>
+			<waist augment="O2456978194432292">Sailfi Belt +1</waist>
+			<ear1>Brutal Earring</ear1>
+			<ear2 augment="O2456978194432312">Lugra Earring +1</ear2>
+
+			<back augment="S81370710841860612387143">Rudianos's Mantle</back>
+		</set>
+		<set name="fuckinmantle">
+			<main augment="S18194027065860">Malevolence</main>
+			<sub augment="M0">Ochain</sub>
+			<head>Sakpata's Helm</head>
+			<body>Sakpata's Plate</body>
+			<hands>Sakpata's Gauntlets</hands>
+			<legs>Sakpata's Cuisses</legs>
+			<feet augment="O17183014912422">Sakpata's Leggings</feet>
+			<neck augment="O2456978194432383">Vim Torque +1</neck>
+			<waist augment="O2456978194432292">Sailfi Belt +1</waist>
+			<ear1>Brutal Earring</ear1>
+			<ear2 augment="O2456978194432312">Lugra Earring +1</ear2>
+			<ring1> Ring +1</ring1>
+			<ring2>ing Ring</ring2>
+			<back augment="S81370710841860612387143">Rudianos's Mantle</back>
+		</set>
+		<set name="wscape">
+			<main augment="O2456978194432336">Ternion Dagger +1</main>
+			<sub augment="M0">Ochain</sub>
+			<range>Ullr</range>
+			<head augment="O2456978194432376">Loess Barbuta +1</head>
+			<body>Chev. Cuirass +2</body>
+			<hands augment="D4106239164418">Souv. Handsch. +1</hands>
+			<legs augment="D15938765744130">Souv. Diechlings +1</legs>
+			<feet augment="D15938765744130">Souveran Schuhs +1</feet>
+			<neck augment="O2216203124736324">Warder's Charm +1</neck>
+			<waist>Carrier's Sash</waist>
+			<ear1 augment="O2422361554944367">Odnowa Earring +1</ear1>
+			<ear2 augment="S44131461564044">Chev. Earring</ear2>
+			<ring1>ing</ring1>
+			<ring2>ing</ring2>
+			<back augment="S81370710841860612387143">Rudianos's Mantle</back>
+		</set>
+	</sets>
+
+	<!-- These set values to variables upon initial loading of the file -->
+	<variables>
+		<var name="init">0</var>
+		<var name="Set">Old</var>
+		<var name="EvasionSetActive">0</var>
+		<var name="Death">0</var>
+		<var name="Charm">0</var>
+		<var name="SIRD">1</var>
+		<var name="MDTSetActive">0</var>
+		<var name="PDTSetActive">0</var>
+		<var name="TH">0</var>
+		<var name="Absorb">0</var>
+		<var name="Reraise">0</var>
+		<var name="MagicEva">0</var>
+		<var name="HippoSocks">1</var>
+	</variables>
+
+	<!-- Various commands used to toggle various modes. Most are self-explanatory. -->
+	<inputcommands>
+
+	<!-- This is the master reset switch for your toggles. Should rest all of them. -->
+	<cmd input="/killall">
+			<setvar name="SIRD" value="0" />
+            <setvar name="Acc" value="0" />
+			<setvar name="Charm" value="0" />
+			<setvar name="Death" value="0" />
+			<setvar name="MagicEva" value="0" />
+			<setvar name="MDTSetActive" value="0" />
+			<setvar name="PDTSetActive" value="0" />
+			<setvar name="EvasionSetActive" value="0" />
+			<setvar name="TH" value="0" />
+			<setvar name="Absorb" value="0" />
+			<setvar name="Reraise" value="0" />
+            <setvar name="HippoSocks" value="0" />
+			<addtochat color="159">KILLED IT ALL, son!</addtochat>
+	</cmd>
+
+	<!-- Accuracy toggle. If you add additional levels, make sure you update WS sets as well! -->
+	<cmd input="/acc">
+			<if advanced="$Set=Old">
+				<setvar name="Set" value="Acc" />
+				<addtochat color="36">Accuracy set on</addtochat>
+			</if>
+			<else>
+				<setvar name="Set" value="Old" />
+				<addtochat color="36">Accuracy set off</addtochat>
+			</else>
+	</cmd>
+	<cmd input="/sird">
+			<if advanced="$SIRD=0">
+				<setvar name="SIRD" value="1" />
+				<addtochat color="36">Spell interrupt set On!</addtochat>
+			</if>
+			<else>
+				<setvar name="SIRD" value="0" />
+				<addtochat color="36">Spell interrupt set Off!</addtochat>
+			</else>
+	</cmd>		
+	<cmd input="/charm">
+			<if advanced="$Charm=0">
+				<setvar name="Charm" value="1" />
+				<addtochat color="36">Charm resist set On!</addtochat>
+			</if>
+			<else>
+				<setvar name="Charm" value="0" />
+				<addtochat color="36">Charm resist set Off!</addtochat>
+			</else>
+	</cmd>
+	<cmd input="/death">
+
+			<if advanced="$Death=0">
+				<setvar name="Death" value="1" />
+				<addtochat color="36">Death resist set On!</addtochat>
+			</if>
+			<else>
+				<setvar name="Death" value="0" />
+				<addtochat color="36">Death resist set Off!</addtochat>
+			</else>
+	</cmd>		
+	<cmd input="/magiceva">
+			<if advanced="$MagicEva=0">
+				<setvar name="MagicEva" value="1" />
+				<addtochat color="36">Magic Evasion set On!</addtochat>
+			</if>
+			<else>
+				<setvar name="MagicEva" value="0" />
+				<addtochat color="36">Magic Evasion set Off!</addtochat>
+			</else>
+	</cmd>
+	<cmd input="/absorb">
+	        <if advanced="$Absorb=0">
+			    <setvar name="Absorb" value="1" />
+				<addtochat color="36">Magic Absorb set on!</addtochat>
+			</if>
+			<else>
+			    <setvar name="Absorb" value="0" />
+				<addtochat color="36">Magic Absorb set off!</addtochat>
+			</else>
+	</cmd>
+
+	<cmd input="/reraise">
+			<if advanced="$Reraise=0">
+				<setvar name="Reraise" value="1" />
+				<addtochat color="36">Zombie mode, son!</addtochat>
+			</if>
+			<else>
+				<setvar name="Reraise" value="0" />
+				<addtochat color="36">Zombie mode OFF, son!</addtochat>
+			</else>
+	</cmd>
+
+	<cmd input="/th">
+			<if advanced="$TH=0">
+				<setvar name="TH" value="1" />
+				<addtochat color="36">Treasure Hunter TP set enabled!</addtochat>
+			</if>
+			<else>
+				<setvar name="TH" value="0" />
+				<addtochat color="36">Treasure Hunter set TP disabled!</addtochat>
+			</else>
+	</cmd>
+
+	<!-- These defensive toggles turn off their peers to avoid make sure they switch appropriately. -->
+	<cmd input="/eva">
+			<setvar name="MDTSetActive" value="0" />
+			<setvar name="PDTSetActive" value="0" />
+			<if advanced="$EvasionSetActive=0">
+				<setvar name="EvasionSetActive" value="1" />
+				<addtochat color="36">Evasion set enabled!</addtochat>
+			</if>
+			<else>
+				<setvar name="EvasionSetActive" value="0" />
+				<addtochat color="36">Evasion set disabled.</addtochat>
+			</else>
+	</cmd>
+	<cmd input="/mdt">
+			<setvar name="EvasionSetActive" value="0" />
+			<setvar name="PDTSetActive" value="0" />
+			<setvar name="TH" value="0" />
+			<if advanced="$MDTSetActive=0">
+				<setvar name="MDTSetActive" value="1" />
+				<addtochat color="36">MDT set enabled!</addtochat>
+			</if>
+			<else>
+				<setvar name="MDTSetActive" value="0" />
+				<addtochat color="36">MDT set disabled.</addtochat>
+			</else>
+	</cmd>
+	<cmd input="/pdt">
+			<setvar name="EvasionSetActive" value="0" />
+			<setvar name="MDTSetActive" value="0" />
+			<setvar name="TH" value="0" />
+			<if advanced="$PDTSetActive=0">
+				<setvar name="PDTSetActive" value="1" />
+				<addtochat color="36">PDT set enabled!</addtochat>
+			</if>
+			<else>
+				<setvar name="PDTSetActive" value="0" />
+				<addtochat color="36">PDT set disabled.</addtochat>
+			</else>
+	</cmd>
+
+	<cmd input="/move">
+			<if advanced="$HippoSocks=0">
+				<setvar name="HippoSocks" value="1" />
+				<addtochat color="36">Hippo socks equipped!</addtochat>
+			</if>
+			<else>
+				<setvar name="HippoSocks" value="0" />
+				<addtochat color="36">Hippo socks un-equipped!</addtochat>
+			</else>
+	</cmd>
+
+	<cmd input="/wson">
+	        <setvar name="autows" value="1"/>
+			<addtochat color="50">Auto WS Enabled</addtochat>
+	</cmd>
+	<cmd input="/wsoff">
+	        <setvar name="autows" value="0"/>
+			<addtochat color="50">Auto WS disabled</addtochat>
+	</cmd>		
+	</inputcommands>
+
+	<!-- These are all of the various rules that decide when to equip gear. Be careful when making
+	any changes to them! -->
+	<idlegear>
+		<!-- When the file loads, this executes txt.txt in Ashita's /scripts folder to set my macro
+		book and set and initiate lockstyle. Since I always forget to turn it on. -->
+	<if advanced="$init=0">
+			<setvar name="init" value="1" />
+			<command>/exec pld.txt</command>
+	</if>  
+
+	<!-- Various rings or equipments you don't want Ashitacast to swap out. You will have to manually
+	unequip them for gearswapping to resume as normal. -->
+		<if eq_rring="Trizek Ring">
+			<equip lock="true">
+				<rring>Trizek Ring</rring>                
+			</equip>
+		</if>
+		<if eq_rring="Dim. Ring (Dem)">
+			<equip lock="true">
+				<rring>Dim. Ring (Dem)</rring>                
+			</equip>
+		</if>
+		<if eq_lring="Dim. Ring (Dem)">
+			<equip lock="true">
+				<lring>Dim. Ring (Dem)</lring>                
+			</equip>
+		</if>
+		<if eq_rring="Warp Ring">
+			<equip lock="true">
+				<rring>Warp Ring</rring>				
+			</equip>
+		</if>
+		<elseif eq_lring="Warp Ring">
+			<equip lock="true">
+				<lring>Warp Ring</lring>				
+			</equip>
+		</elseif>	
+
+	
+		<elseif p_status="resting">
+			<equip set="Resting" />
+		</elseif>
+
+		<elseif advanced="$EvasionSetActive=1">
+			<equip set="Evasion" />
+		</elseif>
+
+		<elseif advanced="$MagicEva=1">
+			<equip set="MagicEva" />
+				<if p_ismoving="True">
+					<equip set="Movement" />
+				</if>
+			<if advanced="$Reraise=1">
+				<equip>
+					<head>Twilight Helm</head>
+					<body>Twilight Mail</body>
+				</equip>
+			</if>
+			<if advanced="$Charm=1">
+				<equip set="Charm" />
+			</if>
+			<if advanced="$Death=1">
+				<equip set="Death" />
+			</if>			
+			<if BuffActive="2">
+				<equip>
+					<neck>Vim Torque</neck>
+				</equip>
+			</if>
+			<if BuffActive="15">
+				<equip>
+					<waist>Gishdubar Sash</waist>
+					<lring>Saida Ring</lring>
+					<rring>Purity Ring</rring>
+				</equip> 
+			</if>			
+		</elseif>	
+
+		<elseif advanced="$MDTSetActive=1">
+			<equip set="MDT" />
+				<if p_ismoving="True">
+					<equip set="Movement" />
+				</if>
+			<if advanced="$Reraise=1">
+				<equip>
+					<head>Twilight Helm</head>
+					<body>Twilight Mail</body>
+				</equip>
+			</if>
+			<if advanced="$Charm=1">
+				<equip set="Charm" />
+			</if>
+			<if advanced="$Death=1">
+				<equip set="Death" />
+			</if>					
+			<if BuffActive="2">
+				<equip>
+					<neck>Vim Torque</neck>
+				</equip>
+			</if>
+			<if BuffActive="15">
+				<equip>
+					<waist>Gishdubar Sash</waist>
+					<lring>Saida Ring</lring>
+					<rring>Purity Ring</rring>
+				</equip> 
+			</if>			
+		</elseif>
+
+
+
+		<elseif advanced="$TH=1">
+			<equip>			
+				<waist>Chaac Belt</waist>
+			</equip>
+		</elseif>
+
+		<elseif advanced="$PDTSetActive=1">
+			<equip set="PDT" />
+			<if advanced="$Reraise=1">
+				<equip>
+					<head>Twilight Helm</head>
+					<body>Twilight Mail</body>
+				</equip>
+			</if>
+			<if advanced="$Charm=1">
+				<equip set="Charm" />
+			</if>
+			<if advanced="$Death=1">
+				<equip set="Death" />
+			</if>				
+				<if p_ismoving="True">
+					<equip set="Movement" />
+				</if>
+			<if BuffActive="2">
+				<equip>
+					<neck>Vim Torque</neck>
+				</equip>
+			</if>
+			<if BuffActive="15">
+				<equip>
+					<waist>Gishdubar Sash</waist>
+					<lring>Saida Ring</lring>
+					<rring>Purity Ring</rring>
+				</equip> 
+			</if>			
+		</elseif>
+
+
+		<else>
+			<if p_status="engaged">
+				<equip set="TP-$Set" />
+				<if advanced="$Reraise=1">
+					<equip>
+						<head>Twilight Helm</head>
+						<body>Twilight Mail</body>
+					</equip>
+				</if>
+				<elseif advanced="$TH=1">
+					<equip>
+						<waist>Chaac Belt</waist>
+					</equip>
+				</elseif>
+				<elseif advanced="$Reraise=1">
+					<equip>
+						<head>Twilight Helm</head>
+						<body>Twilight Mail</body>
+					</equip>
+				</elseif>
+				<if advanced="$Charm=1">
+					<equip set="Charm" />
+				</if>
+				<if advanced="$Death=1">
+					<equip set="Death" />
+				</if>					
+				<if BuffActive="2">
+					<equip>
+						<neck>Vim Torque</neck>
+					</equip>
+				</if>
+				<if BuffActive="15">
+					<equip>
+						<waist>Gishdubar Sash</waist>
+						<lring>Saida Ring</lring>
+						<rring>Purity Ring</rring>
+					</equip> 
+				</if>	
+			</if>
+			<else>
+
+				<equip set="Idle" />
+				<if e_area="Ru'Lude*|Nashmau|Tavnazian Safehold|Port*|Bastok*|Windurst*|*San d'Oria|*Jeuno|*Whitegate|*Adoulin|Selbina|Mhaura|Norg">
+					<equip set="Town" />
+				</if>		
+				<if p_ismoving="True">
+				    <if BuffInactive="32">
+					    <if p_hp=">1992">
+					    <equip set="Movement" />
+						</if>
+					</if>
+				</if>
+				<if advanced="$Charm=1">
+					<equip set="Charm" />
+				</if>
+				<if advanced="$Death=1">
+					<equip set="Death" />
+				</if>
+				<if BuffActive="2">
+					<equip>
+						<neck>Vim Torque</neck>
+					</equip>
+				</if>
+				<if BuffActive="15">
+					<equip>
+						<waist>Gishdubar Sash</waist>
+						<lring>Saida Ring</lring>
+						<rring>Purity Ring</rring>
+					</equip> 
+				</if>					
+				<else>
+					<if advanced="$Reraise=1">
+						<equip>
+							<head>Twilight Helm</head>
+							<body>Twilight Mail</body>
+						</equip>
+					</if>
+				</else>
+
+			</else>
+		</else>
+	</idlegear>
+
+	<!-- That infamous theoretical ranged set is controlled here. -->
+	<preranged>
+		<equip set="Ranged" />
+	</preranged>
+
+	<!-- Various precast gear is controlled here. -->
+	<premagic>	
+		<equip set="FastCast" baseset="SIRD" />
+		<if ad_name="Cure*">
+			<equip>
+				<neck>Diemer Gorget</neck>
+				<ear1>Mendi. Earring</ear1>
+			</equip>
+		</if>
+		<elseif ad_name="Phalanx*">
+			<equip>
+				<waist>Siegel Sash</waist>
+			</equip>
+		</elseif>
+	</premagic>
+
+	<!-- Various swaps for midcast on spells are controlled here. -->
+	<midmagic>
+		<if advanced="$SIRD=1" >
+			<equip set="SIRD" lock="true" />
+		</if> 
+		<if ad_name="Monomi*">
+			<command>/cancel 71</command>
+		</if>
+		<elseif ad_name="Cure*">
+			<if p_hp=">2200">
+				<equip set="CureHP" />
+			</if>
+			<else>
+				<equip set="Cure" />
+			</else>
+		
+		</elseif>
+		<elseif ad_name="Phalanx*">
+			<equip set="Phalanx" />
+		</elseif>
+		<elseif ad_name="Enlight*">
+			<equip set="Enlight" />
+		</elseif>
+		<elseif ad_name="Reprisal">
+			<equip set="Reprisal" lock="true" />
+		</elseif>		
+		<elseif ad_name="Flash">
+			<equip set="Flash" />
+		</elseif>
+		<elseif ad_name="Holy*">
+			<equip set="Holy" />
+		</elseif>
+		<elseif ad_name="Protect*">
+		    <equip set="Protect" />
+		</elseif>
+		<elseif ad_name="Aquaveil*">
+		    <equip set="Aquaveil" />
+		</elseif>
+		<elseif ad_name="Diaga*">
+		    <equip set="Diaga" />
+		</elseif>
+		<elseif ad_name="Utsusemi: Ichi">
+			<!-- Cancels shadows if... -->
+			<if buffactive="66">
+				<!-- One is shadow left -->
+				<command>/cancel 66</command>
+			</if>
+			<elseif buffactive="444">
+				<!-- Two shadows are left -->
+				<command>/cancel 444</command>
+			</elseif>
+			<else>
+				<!-- Three are shadows left -->
+				<command>/cancel 445</command>
+			</else>
+		</elseif>
+		<else>
+			<equip set="Haste" />				
+		</else>
+	</midmagic>
+
+	<!-- This forces Ashitcast to swap your gear for Job Abilities. -->
+	<jobability>                           
+		<if ad_name="Provoke">
+			<equip set="Enmity" />
+		</if>
+		<elseif ad_name="Sentinel">
+			<equip set="Sentinel" />
+		</elseif>
+		<elseif ad_name="Chivalry">
+			<equip set="Chivalry" />
+		</elseif>
+		<elseif ad_name="Rampart">
+			<equip set="Rampart" />
+		</elseif>
+		<elseif ad_name="Shield Bash">
+			<equip set="Shield Bash" />
+		</elseif>
+		<elseif ad_name="Invincible">
+			<equip set="Invincible" />
+		</elseif>
+		<elseif ad_name="Holy Circle">
+			<equip set="Holy Circle" />
+		</elseif>
+		<elseif ad_name="Fealty">
+			<equip set="Fealty" />
+		</elseif>
+		<elseif ad_name="Divine Emblem">
+			<equip set="Divine Emblem" />
+		</elseif>
+		<elseif ad_name="Cover">
+			<equip set="Cover" />
+		</elseif>
+
+
+		<elseif ad_name="Spectral Jig">
+			<command>/cancel 71</command>
+		</elseif>
+	</jobability>
+
+	<!-- These force Ashitcast to swap for your various WS. You can remove the
+	HP checks if you'd like. These check your current HP and will swap to a
+	WS set with more HP so your HP doesn't drop too much.-->
+	<weaponskill>
+		<if ad_name="Aeolian Edge">
+			<equip set="Aeolian-$Set" />
+		</if>
+		
+		<if ad_name="Savage Blade">
+			<if p_hp=">2300">
+				<equip set="Savage-$SetHP" />
+			</if>
+			<else>
+				<equip set="Savage-$Set" />
+			</else>
+
+		</if>
+		<elseif ad_name="Requiescat"> 
+			<if p_hp=">2300">
+				<equip set="Req-$SetHP" />
+			</if>
+			<else>
+				<equip set="Req-$Set" />
+			</else>		
+
+		</elseif>
+		<elseif ad_name="Chant du Cygne">
+					<if p_hp=">2200">
+				<equip set="Chant-$SetHP" />
+			</if>
+			<else>
+				<equip set="Chant-$Set" />
+			</else>
+	
+		</elseif>
+		<elseif ad_name="Sanguine Blade">
+					<if p_hp=">2400">
+				<equip set="Sang-$SetHP" />
+			</if>
+			<else>
+				<equip set="Sang-$Set" />
+			</else>
+
+		</elseif>	
+		<elseif ad_name="Atonement"> 
+			<equip set="Atone-$Set" />
+		</elseif>	
+		<else>
+			<equip set="Multi-$Set" />
+		</else>
+		
+        <if e_time=">17.01|<6.59"><equip><lear>Lugra Earring +1</lear></equip></if>
+		<elseif p_tp="<3000"><equip><ear1>Moonshade Earring</ear1></equip></elseif>
+		<!--<if e_time=">17.01|<6.59"><equip><lear>Lugra Earring +1</lear></equip></if> -->
+	</weaponskill>
+</ashitacast>

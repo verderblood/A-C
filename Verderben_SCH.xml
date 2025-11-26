@@ -1,0 +1,576 @@
+<ashitacast>
+	<settings> <!--Contains settings specific to this xml, must be set to true/false to override default-->
+		<buffupdate>true</buffupdate> <!--Determines if your idlegear will be parsed when you gain/lose a buff. Default: TRUE -->
+		<statusupdate>true</statusupdate> <!--Determines if your idlegear will be parsed when you change status(stand/rest/engage/etc).  Default: TRUE -->
+		<hpupdate>false</hpupdate> <!--Determines if your idlegear will be parsed when your HP % changes.  Default: TRUE -->
+		<autoupdate>true</autoupdate> <!--Determines if your idlegear will be parsed on outgoing status updates(roughly every 350ms).  Default: TRUE-->
+	</settings>
+	<sets>
+		<set name="idle-DT"> <!--Gear when doing nothing-->
+			<main></main>
+			<sub></sub>
+			<ammo>Staunch Tathlum +1</ammo>
+			<head>Arbatel Bonnet +2</head>
+			<body>Arbatel Gown +2</body>
+			<hands>Nyame Gauntlets</hands>
+			<legs>Nyame Flanchard</legs>
+			<feet>Nyame Sollerets</feet>
+			<neck>Loricate Torque +1</neck>
+			<waist>Carrier's Sash</waist>
+			<ear1>Arete del luna +1</ear1>
+			<ear2>Ethereal Earring</ear2>
+			<ring1>Shadow Ring</ring1>
+			<ring2>Defending ring</ring2>
+			<back>Shadow mantle</back>
+		</set>
+		<set name="Cursna" baseset="Haste"> <!--Cursna Haste Fastcast-->
+		    <head>Vanya hood</head>
+			<feet>Vanya clogs</feet>
+			<ring1>Menelaus's ring</ring1>
+			<ring2>Stikini ring</ring2>
+		</set>
+		<set name="Resting">
+			<main>Chatoyant Staff</main>
+			<sub>Oneiros Grip</sub>
+			<ammo>Ombre Tathlum</ammo>
+			<head>Nefer Khat +1</head>
+			<neck>Twilight Torque</neck>
+			<lear>Loquac. Earring</lear>
+			<rear>Magnetic Earring</rear>
+			<body>Heka's Kalasiris</body>
+			<hands>Serpentes Cuffs</hands>
+			<lring>Prolix Ring</lring>
+			<rring>Tamas Ring</rring>
+			<back>Umbra Cape</back>
+			<waist>Pythia Sash +1</waist>
+			<legs>Nares Trews</legs>
+			<feet>Chelona Boots +1</feet>
+		</set>
+		<set name="idle-Ref" baseset="idle-DT">
+		    <ammo>Homiliary</ammo>
+		</set>
+		<set name="Nuke">
+			<main>Dayb</main>
+			<sub>Bun</sub>
+			<ammo augment="O2405193482240343">Ghastly Tathlum +1</ammo>
+			<head>Arbatel Bonnet +2</head>
+			<body>Acad. gown +3</body>
+			<hands augment="D20976940616643">Amalric Gages +1</hands>
+			<legs augment="D20976940633860">Amalric Slops +1</legs>
+			<feet>Arbatel Loafers +2</feet>
+			<neck augment="O2456978194432218">Argute Stole</neck>
+			<waist augment="O2456978194432295">Acuity Belt +1</waist>
+			<ear1>Malignance Earring</ear1>
+			<ear2>Arbatel Earring</ear2>
+			<ring1>Weather. Ring</ring1>
+			<ring2 augment="O2456978194432306">Metamor. Ring +1</ring2>
+			<back augment="O2439593852928363">Aurist's Cape +1</back>
+		</set>
+		<set name="EleDot" baseset="Nuke">
+			<legs>Agwu's slops</legs>
+			<lear>Lifestorm Earring</lear>
+			<rear>Psystorm Earring</rear>
+			<lring>Maquette Ring</lring>
+			<rring>Sangoma Ring</rring>
+		</set>
+		<set name="Impact">
+			<main>Atinian Staff +1</main>
+			<sub>Wizzan Grip</sub>
+			<range>Aureole</range>
+			<neck>Eddy Necklace</neck>
+			<lear>Lifestorm Earring</lear>
+			<rear>Psystorm Earring</rear>
+			<body>Twilight Cloak</body>
+			<hands>Yaoyotl Gloves</hands>
+			<lring>Maquette Ring</lring>
+			<rring>Sangoma Ring</rring>
+			<back>Ogapepo Cape +1</back>
+			<waist>Olympus Sash</waist>
+			<legs>Bokwus Slops</legs>
+			<feet>Bokwus boots</feet>
+		</set>
+		<set name="Kaustra" baseset="Nuke">
+		</set>
+		<set name="Enfeeb-ACC">
+			<main>Atinian Staff +1</main>
+			<sub>Mephitis Grip</sub>
+			<range>Aureole</range>
+			<head>Nahtirah Hat</head>
+			<neck>Weike Torque</neck>
+			<lear>Lifestorm Earring</lear>
+			<rear>Psystorm Earring</rear>
+			<body>Bokwus Robe</body>
+			<hands>Hagondes Cuffs</hands>
+			<lring>Stikini Ring</lring>
+			<rring>Metamorph Ring +1</rring>
+			<back>Refraction Cape</back>
+			<waist>Ninurta's Sash</waist>
+			<legs>Bokwus Slops</legs>
+			<feet>Bokwus boots</feet>
+		</set>
+		<set name="Enfeeb-MND">
+			<main>Atinian Staff +1</main>
+			<sub>Mephitis Grip</sub>
+			<range>Aureole</range>
+			<head>Nahtirah Hat</head>
+			<neck>Weike Torque</neck>
+			<lear>Lifestorm Earring</lear>
+			<rear>Psystorm Earring</rear>
+			<body>Bokwus Robe</body>
+			<hands>Yaoyotl Gloves</hands>
+			<lring>Stikini Ring</lring>
+			<rring>Metamorph Ring +1</rring>
+			<back>Ogapepo Cape +1</back>
+			<waist>Ovate Rope</waist>
+			<legs>Bokwus Slops</legs>
+			<feet>Bokwus boots</feet>
+		</set>
+		<set name="Stoneskin">
+			<main>M</main>
+			<sub>Ful</sub>
+			<ammo>Staunch tathlum +1</ammo>
+			<head>Arbatel bonnet +2</head>
+			<neck>Noden's gorget</neck>
+			<lear>Earthcry earring</lear>
+			<rear>Andoaa earring</rear>
+			<body>Ros. Jaseran +1</body>
+			<hands>Arbatel bracers +2</hands>
+			<lring>Stikini Ring</lring>
+			<rring>Defending Ring</rring>
+			<back>Fi follet cape +1</back>
+			<waist>Siegel Sash</waist>
+			<legs>Kaykaus tights</legs>
+			<feet>Kaykaus boots</feet>
+		</set>
+		<set name="Aspir">
+			<main>Atinian Staff +1</main>
+			<sub>Vivid Strap +1</sub>
+			<range>Aureole</range>
+			<head>Pixie hairpin +1</head>
+			<neck>Erra pendant</neck>
+			<lear>Hirudinea Earring</lear>
+			<rear>Mani Earring</rear>
+			<body>Hedera Cotehardie</body>
+			<hands>Hagondes Cuffs</hands>
+			<lring>EvanescenceRing</lring>
+			<rring>Sangoma Ring</rring>
+			<back>Merciful Cape</back>
+			<waist>Fucho-no-obi</waist>
+			<legs>Bokwus Slops</legs>
+			<feet>Agwu's Pigaches</feet>
+		</set>
+		<set name="Stun">
+			<main>Atinian Staff +1</main>
+			<sub>Mephitis Grip</sub>
+			<range>Aureole</range>
+			<head>Nahtirah Hat</head>
+			<neck>Orunmila's Torque</neck>
+			<lear>Lifestorm Earring</lear>
+			<rear>Psystorm Earring</rear>
+			<body>Hedera Cotehardie</body>
+			<hands>Hagondes Cuffs</hands>
+			<lring>Stikini Ring</lring>
+			<rring>Metamorph Ring +1</rring>
+			<back>Ogapepo Cape +1</back>
+			<waist>Ninurta's Sash</waist>
+			<legs>Bokwus Slops</legs>
+			<feet>Bokwus boots</feet>
+		</set>
+		<set name="Enhancing">
+			<main></main>
+			<sub>Fulcio Grip</sub>
+			<ammo>Savant's Treatise</ammo>
+			<head>Arbatel bonnet +2</head>
+			<neck>Incanter's Torque</neck>
+			<body>Telchine chasuble</body>
+			<lear>Andoaa earring</lear>
+			<rear>Calamitous earring</rear>
+			<hands>Arbatel Bracers +2</hands>
+			<lring>Stikini ring</lring>
+			<rring>Stikini ring</rring>
+			<back>Fi folet cape +1</back>
+			<waist>Embla sash</waist>
+			<legs>Telchine braconi</legs>
+			<feet>Kaykaus Boots</feet>
+		</set>
+		<set name="Cure">
+			<main>Dbreak</main>
+			<sub>OneiGrip</sub>
+			<ammo>Staunch tathlum +1</ammo>
+			<head>Vanya hood</head>
+			<neck>Incanter's torque</neck>
+			<lear>Nourishing earring +1</lear>
+			<rear>Calamitous earring</rear>
+			<body>Ros. Jaseran +1</body>
+			<hands>Telchine gloves</hands>
+			<lring>Stikini ring</lring>
+			<rring>Stikini ring</rring>
+			<back>Aurist's cape +1</back>
+			<waist>Hachirin-no-obi</waist>
+			<legs>Vanya slops</legs>
+			<feet>Kaykaus boots</feet>
+		</set>
+		<set name="Haste" baseset="DT"> <!-- Maximum Recast Reduction -->
+			<main>Atinian Staff +1</main>
+			<sub>Vivid Strap +1</sub>
+			<ammo>Sapience Orb</ammo>
+			<head>Nahtirah Hat</head>
+			<neck>Voltsurge Torque</neck>
+			<lear>Loquac. Earring</lear>
+			<rear>Magnetic Earring</rear>
+			<body>Hedera Cotehardie</body>
+			<hands>Bokwus Gloves</hands>
+			<lring>Tamas Ring</lring>
+			<rring>Prolix Ring</rring>
+			<back>Swith Cape +1</back>
+			<waist>Embla Sash</waist>
+			<legs>Bokwus Slops</legs>
+			<feet>Bokwus boots</feet>
+		</set>
+		<set name="Precast">
+			<main></main>
+			<ammo>Staunch Tathlum +1</ammo>
+			<head>Amalric Coif</head>
+			<body>Ros. Jaseran +1</body>
+			<hands>Acad. Bracers +2</hands>
+			<legs>Pinga Pants</legs>
+			<feet augment="S106124892985379">Merlinic Crackows</feet>
+			<neck>Voltsurge Torque</neck>
+			<waist>Embla Sash</waist>
+			<ear1>Malignance Earring</ear1>
+			<ear2>Arbatel Earring</ear2>
+			<ring1>Shadow Ring</ring1>
+			<ring2>Metamor. Ring +1</ring2>
+			<back augment="S80722170780164612714629">Lugh's Cape</back>
+		</set>
+		<set name="Sublimation">
+			<head>Academic's Mortarboard +1</head>
+			<body>Pedagogy gown</body>
+			<rear>Savant's Earring</rear>
+			<lring>Woltaris ring</lring>
+			<waist>Embla sash</waist>
+		</set>
+		
+		<set name="TP1">
+  			<ammo>Amar cluster</ammo>
+			<head>Blistering Sallet +1</head> <!-- Null Mask get one for Blood first = X-->
+			<body>Arbatel Gown +2</body>
+			<hands>Nyame Gauntlets</hands>
+			<legs>Nyame Flanchard</legs>
+			<feet>Nyame Sollerets</feet>
+			<neck>Sanctity Necklace</neck> <!-- Null Loop=X-->
+			<waist>Eschan Stone</waist> <!-- Null Belt =x-->
+			<ear1>Domin. earring +1</ear1>
+			<ear2>Telos Earring</ear2>
+			<ring1>Defending Ring</ring1>
+			<ring2>Chirich Ring +1</ring2>
+			<back>Aurist's Cape +1</back> <!-- null shawl = x -->
+		</set>
+
+		<set name="Regen">
+			<main>Musa</main>
+			<sub>Kaja grip</sub>
+			<ammo>Staunch Tathlum +1</ammo>
+			<head>Arbatel Bonnet +2</head>
+			<body augment="S66932770340864">Telchine Chas.</body>
+			<hands>Arbatel Bracers +2</hands>
+			<legs augment="S84524956385280">Telchine Braconi</legs>
+			<feet>Kaykaus Boots</feet>
+			<neck>Incanter's Torque</neck>
+			<waist>Embla Sash</waist>
+			<ear1>Andoaa Earring</ear1>
+			<ear2>Calamitous Earring</ear2>
+			<ring1>Stikini Ring</ring1>
+			<ring2>Stikini Ring</ring2>
+			<back augment="S14610233904384410611">Bookworm's Cape</back>
+		</set>
+		
+		<set name="Black Halo">
+			<ammo>Crepuscular Pebble</ammo>
+			<head>Blistering Sallet +1</head>
+			<body>Nyame Mail</body>
+			<hands>Jhakri Cuffs +2</hands>
+			<legs>Nyame Flanchard</legs>
+			<feet>Nyame Sollerets</feet>
+			<neck>Fotia Gorget</neck>
+			<waist>Fotia Belt</waist>
+			<ear1>Telos Earring</ear1>
+			<ear2>Arbatel Earring</ear2>
+			<ring1>Rufescent Ring</ring1>
+			<ring2>Epaminondas' Ring</ring2>
+			<back>Aurist's Cape +1</back>
+		</set>
+		<set name="ShininStrike">
+			<ammo>Staunch Tathlum +1</ammo>
+			<head>Arbatel Bonnet +2</head>
+			<body>Arbatel Gown +2</body>
+			<hands>Jhakri Cuffs +2</hands>
+			<legs>Nyame Flanchard</legs>
+			<feet>Arbatel Loafers +2</feet>
+			<neck>Fotia Gorget</neck>
+			<waist>Fotia Belt</waist>
+			<ear1>Malignance Earring</ear1>
+			<ear2>Arbatel Earring</ear2>
+			<ring1>Rufescent Ring</ring1>
+			<ring2>Metamor. Ring +1</ring2>
+			<back>Lugh's Cape</back>
+		</set>
+	</sets>
+
+	<!-- These set values to variables upon initial loading of the file -->
+	<variables>
+
+		<var name="init">0</var>
+		<var name="Set">No</var>
+		<var name="IdleSet">DT</var>
+		<var name="Refresh">0</var>
+		
+	</variables>
+	
+	<inputcommands>
+		<cmd input="/strat 1">
+			<if buffactive="358|401">
+				<command>/ja "Penury" &lt;me&gt;</command>
+			</if>
+			<elseif buffactive="359|402">
+				<command>/ja "Parsimony" &lt;me&gt;</command>
+			</elseif>
+		</cmd>
+		<cmd input="/strat 2">
+			<if buffactive="358|401">
+				<command>/ja "Celerity" &lt;me&gt;</command>
+			</if>
+			<elseif buffactive="359|402">
+				<command>/ja "Alacrity" &lt;me&gt;</command>
+			</elseif>
+		</cmd>
+		<cmd input="/strat 3">
+			<if buffactive="358|401">
+				<command>/ja "Rapture" &lt;me&gt;</command>
+			</if>
+			<elseif buffactive="359|402">
+				<command>/ja "Ebullience" &lt;me&gt;</command>
+			</elseif>
+		</cmd>
+		<cmd input="/strat 4">
+			<if buffactive="358|401">
+				<command>/ja "Accession" &lt;me&gt;</command>
+			</if>
+			<elseif buffactive="359|402">
+				<command>/ja "Manifestation" &lt;me&gt;</command>
+			</elseif>
+		</cmd>
+		<cmd input="/strat 5">
+			<if buffactive="358|401">
+				<command>/ja "Altruism" &lt;me&gt;</command>
+			</if>
+			<elseif buffactive="359|402">
+				<command>/ja "Focalization" &lt;me&gt;</command>
+			</elseif>
+		</cmd>
+		<cmd input="/strat 6">
+			<if buffactive="358|401">
+				<command>/ja "Tranquility" &lt;me&gt;</command>
+			</if>
+			<elseif buffactive="359|402">
+				<command>/ja "Equanimity" &lt;me&gt;</command>
+			</elseif>
+		</cmd>
+		<cmd input="/strat 7">
+			<if buffactive="358|401">
+				<command>/ja "Perpetuance" &lt;me&gt;</command>
+			</if>
+			<elseif buffactive="359|402">
+				<command>/ja "Immanence" &lt;me&gt;</command>
+			</elseif>
+		</cmd>
+		
+		<cmd input="/acc">
+
+			<if advanced="$Set=No">
+				<setvar name="Set" value="Melee" />
+				<addtochat color="57">Melee mode, son!</addtochat>
+			</if>
+			<else>
+				<setvar name="Set" value="No" />
+				<addtochat color="57">Let's just cast some shit, son!</addtochat>
+			</else>
+		</cmd>
+		
+		<!-- Use "/idleset Refresh", "/idleset DT", etc in macros -->
+		<cmd input="/idleset ">
+				         <setvar name="IdleSet" value="%arg1" />
+            <addtochat color="159">Idle set in use: $IdleSet</addtochat>
+		</cmd>
+	</inputcommands>
+
+	<jobability>
+		<if ad_name="Light Arts">
+			<if BuffActive="358">
+				<registerbuff id="358" />
+				<clearbuff id="401" />
+				<change id="234" />
+			</if>
+			<else>
+				<registerbuff id="401" />
+				<clearbuff id="358" />
+			</else>
+			<registerbuff id="359" active="false" />
+			<registerbuff id="402" active="false" />
+		</if>
+		<if ad_name="Dark Arts">
+			<if BuffActive="359">
+				<registerbuff id="359" />
+				<clearbuff id="402" />
+				<change id="235" />
+			</if>
+			<else>
+				<registerbuff id="402" />
+				<clearbuff id="359" />
+			</else>
+			<registerbuff id="358" active="false" />
+			<registerbuff id="401" active="false" />
+		</if>
+		<if ad_name="Penury"><registerbuff id="360" /></if>
+		<if ad_name="Parsimony"><registerbuff id="361" /></if>
+		<if ad_name="Celerity"><registerbuff id="362" /></if>
+		<if ad_name="Alacrity"><registerbuff id="363" /></if>
+		<if ad_name="Rapture"><registerbuff id="364" /></if>
+		<if ad_name="Ebullience"><registerbuff id="365" /></if>
+		<if ad_name="Perpetuance"><registerbuff id="469" /></if>
+		<if ad_name="Tabula Rasa"><equip><legs>Argute Pants +2</legs></equip></if>
+		<if ad_name="Sublimation"><equip set="Sublimation" /></if>
+	</jobability>
+
+	<!-- These are all of the various rules that decide when to equip gear. Be careful when making
+	any changes to them! -->
+	<idlegear>
+		<!-- When the file loads, this executes txt.txt in Ashita's /scripts folder to set my macro
+		book and set and initiate lockstyle. Since I always forget to turn it on. -->
+	<if advanced="$init=0">
+			<setvar name="init" value="1" />
+			<command>/exec sch.txt</command>
+	</if>  
+		<if eq_rring="Dim. Ring (Dem)">
+			<equip lock="true">
+				<rring>Dim. Ring (Dem)</rring>                
+			</equip>
+		</if>
+		<if eq_lring="Dim. Ring (Dem)">
+			<equip lock="true">
+				<lring>Dim. Ring (Dem)</lring>                
+			</equip>
+		</if>
+		<if eq_rring="Warp Ring">
+			<equip lock="true">
+				<rring>Warp Ring</rring>				
+			</equip>
+		</if>
+		<elseif eq_lring="Warp Ring">
+			<equip lock="true">
+				<lring>Warp Ring</lring>				
+			</equip>
+		</elseif>	
+	
+
+		<else>
+			<equip set="Idle-$IdleSet" />
+		    <if BuffInactive="32"><equip><feet>Hippo. Socks</feet></equip></if>
+		
+            <if p_status="engaged">
+       		    <equip set="TP1" />
+		    </if>					
+		</else>
+	</idlegear>
+
+	<premagic>
+		<equip set="Precast" />
+		<if ad_name="Impact">
+			<equip>
+				<head>Derp</head>
+				<body>Twilight Cloak</body>
+			</equip>
+		</if>
+	</premagic>
+
+
+	<midmagic>
+		<if ad_name="Stun">
+			<equip set="Stun" />
+			<if buffactive="Thunderstorm">
+				<if buffactive="182">
+					<equip><feet>Arbatel Loafers +2</feet></equip>
+				</if>
+			</if>
+			<return />
+		</if>	
+		<if ad_name="Stoneskin">
+			<equip set="Stoneskin" />
+		</if>
+		<elseif ad_name="Cure*|Curaga*">
+			<equip set="Cure" />
+			<if mode="OR" e_weatherelement="Light" e_dayelement="Light">
+				<equip>
+					<back>Twilight Cape</back>
+					<waist>Korin Obi</waist>
+					<legs>Nares Trews</legs>
+				</equip>
+			</if>
+			<elseif ad_name="*na">
+				<if ad_name="Cursna">
+					<equip set="Cursna"/>
+				</if>
+			</elseif>
+			<if ad_name="Kaustra"><equip set="Kaustra" /></if>
+		</elseif>
+		<elseif ad_skill="Ninjutsu"><equip set="Haste" /></elseif>
+		<elseif ad_skill="DarkMagic"><equip set="Aspir" /></elseif>
+		<elseif ad_skill="ElementalMagic">
+			<if ad_name="Burn|Choke|Shock|Rasp|Drown|Choke"><equip set="EleDot" /></if>
+			<elseif ad_name="Impact"><equip set="Impact" /></elseif>
+			<else>
+				<equip when="$GearTime" set="Nuke" />
+				<if advanced="%ad_element=%e_dayelement">
+					<if ad_element="Light"><equip><waist>Korin Obi</waist></equip></if>
+					<equip>
+						<!--<rring>Zodiac Ring</rring>-->
+						<back>Twilight Cape</back>
+					</equip>
+				</if>
+				<elseif advanced="%ad_element=%e_weatherelement">
+					<if ad_element="Light"><equip when="midcast"><waist>Korin Obi</waist></equip></if>
+					<equip><back>Twilight Cape</back></equip>
+				</elseif>
+			</else>
+		</elseif>
+		<elseif ad_skill="EnfeeblingMagic">
+			<if ad_name="Slow|Paralyze"><equip set="Enfeeb-MND" /></if>
+			<else><equip set="Enfeeb-ACC" /></else>		
+		</elseif>
+		<elseif ad_skill="EnhancingMagic">
+			<if ad_name="Embrava|En*|Bar*|Phalanx"><equip set="Enhancing" /></if>
+			<else><equip set="Haste" /></else>
+			<if ad_name="Regen*"><equip set="Regen" /></if>
+			<if buffactive="469"><equip><hands>Svnt. Bracers +2</hands></equip></if>
+			<if ad_name="*storm"><equip><feet>Argute Loafers +2</feet></equip></if>
+		</elseif>
+		
+		<if buffactive="360|361" ad_name="!Embrava"><equip><legs>Savant's Pants +2</legs></equip></if>
+	</midmagic>
+	
+	<weaponskill>
+	    <if ad_name="Shining Strike">
+		    <equip set="ShininStrike" />
+			<gearlock length="2" />
+		</if>
+		<if ad_name="Black Halo">
+		    <equip set="Black Halo" />
+			<gearlock length="2" />
+		</if>
+		<if ad_name="Omniscience">
+		    <equip set="Omniscience" />
+			<gearlock length="2" />
+		</if>
+	</weaponskill>
+	
+</ashitacast>
